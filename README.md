@@ -78,3 +78,55 @@ to this repository as I progress.
 
 This repository contains my own practice and learning progress.
 
+
+
+\## Day 6 – ORDER BY, DISTINCT and LIMIT
+
+
+
+\*\*Topics Covered:\*\*
+
+
+
+\- ORDER BY – Sorting records in ascending and descending order.
+
+\- DISTINCT – Retrieving unique values from a column.
+
+\- LIMIT – Restricting the number of rows returned.
+
+
+
+\*\*Practical Exercises:\*\*
+
+
+
+\- Displayed students based on highest and lowest marks.
+
+\- Sorted student names alphabetically.
+
+\- Retrieved unique courses, ages and marks.
+
+\- Displayed top 3 students based on marks.
+
+\- Retrieved students using multiple SQL conditions.
+
+
+
+\*\*Bonus Challenge:\*\*
+
+
+
+Combined WHERE, IN, AND, ORDER BY and LIMIT to retrieve the top 2 students from BTech and BCA courses with marks above 80.
+
+
+
+\*\*Tools Used:\*\* MySQL Workbench, Git and GitHub.
+
+
+
+\*\*Status:\*\* Completed ✅
+
+
+
+\*\*SQL Practice File:\*\* `Day-06-Order-Distinct-Limit/day06\_order\_by\_distinct\_limit.sql`
+
