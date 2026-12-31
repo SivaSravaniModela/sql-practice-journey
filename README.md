@@ -130,3 +130,28 @@ Combined WHERE, IN, AND, ORDER BY and LIMIT to retrieve the top 2 students from 
 
 \*\*SQL Practice File:\*\* `Day-06-Order-Distinct-Limit/day06\_order\_by\_distinct\_limit.sql`
 
+## Day 7 – SQL Aggregate Functions
+
+**Topics Practised:**
+- COUNT() – Count records in a table.
+- SUM() – Calculate the total of numeric values.
+- AVG() – Calculate average values.
+- MAX() – Find the highest value.
+- MIN() – Find the lowest value.
+- GROUP BY – Group records based on common values.
+- HAVING – Filter grouped results.
+- COUNT(DISTINCT) – Count unique values.
+
+**Hands-on Practice:**
+- Completed 15 SQL homework questions.
+- Practised aggregate functions with WHERE conditions.
+- Calculated course-wise student counts, averages, maximum and total marks.
+- Used GROUP BY and HAVING together.
+- Solved 5 bonus SQL challenges, including finding the second-highest marks using a subquery.
+
+**Tool Used:** MySQL Workbench
+
+**Practice File:** `Day-07-Aggregate-Functions/day07_aggregate_functions.sql`
+
+Learning SQL through hands-on practice and real queries.
+
