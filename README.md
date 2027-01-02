@@ -155,3 +155,23 @@ Combined WHERE, IN, AND, ORDER BY and LIMIT to retrieve the top 2 students from 
 
 Learning SQL through hands-on practice and real queries.
 
+## Day 8 - SQL JOINs
+
+**Topics Covered:**
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- CROSS JOIN
+- SELF JOIN
+- Table aliases
+- Joining multiple tables
+
+**Practical Work:**
+- Retrieved student and course details using INNER JOIN.
+- Identified unmatched records using LEFT JOIN and RIGHT JOIN.
+- Generated combinations using CROSS JOIN.
+- Connected employees with their managers using SELF JOIN.
+- Completed 15 practical exercises and 5 bonus interview questions.
+
+**Practice File:** `Day-08-SQL-Joins/day08_sql_joins.sql`
+
